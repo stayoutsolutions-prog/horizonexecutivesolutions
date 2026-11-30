@@ -74,6 +74,8 @@ section.hero{background:rgba(244,244,243,.74)}
 section.dark{background:rgba(27,27,27,.94)}
 section.contact{background:rgba(255,255,255,.92)}
 footer{background:rgba(244,244,243,.93)}
+.grid.g3{grid-template-columns:repeat(3,1fr)}
+@media(max-width:760px){.grid.g3{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -84,7 +86,7 @@ footer{background:rgba(244,244,243,.93)}
 
 <main id="top">
 
-<section class="hero"><svg class="art" viewBox="0 0 400 400" aria-hidden="true"><rect class="a" x="20" y="20" width="170" height="110"/><rect class="b" x="210" y="20" width="170" height="110"/><rect class="b" x="20" y="150" width="110" height="110"/><rect class="c" x="150" y="150" width="110" height="110"/><rect class="a" x="280" y="150" width="100" height="110"/><rect class="a" x="20" y="280" width="240" height="100"/><rect class="d" x="280" y="280" width="100" height="100"/></svg><div class="wrap">
+<section class="hero"><div class="wrap">
 <h1>Your inbox, calendar, and follow-ups, handled by a real person.</h1>
 <p class="lead">Dedicated remote executive assistants for solo professionals who would rather spend their time on clients than on admin.</p>
 <div class="cta"><a class="btn" href="#contact">Start intake form</a><a class="btn alt" href="#catchup">See the catch-up package</a></div>
@@ -114,7 +116,7 @@ footer{background:rgba(244,244,243,.93)}
 
 <section id="services"><div class="wrap">
 <h2>What your assistant handles.</h2>
-<ul class="grid">
+<ul class="grid g3">
 <li><h3>Inbox management</h3><span class="muted">Sorting, labeling, archiving, and drafting replies for your review.</span></li>
 <li><h3>Calendar and scheduling</h3><span class="muted">Bookings, reschedules, and reminders kept in order.</span></li>
 <li><h3>Email and phone follow-up</h3><span class="muted">Template-based follow-ups and FAQ management.</span></li>
