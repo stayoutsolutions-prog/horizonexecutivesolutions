@@ -233,6 +233,196 @@
       line-height: 1.4;
     }
 
+    /* TOP PRICING BAR */
+    .top-pricing-strip {
+      background-color: var(--horizon-green-tint);
+      border-bottom: 2px solid var(--border-light);
+      padding: 36px 0;
+    }
+
+    .top-pricing-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+
+    .top-pricing-header h2 {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--bg-black);
+    }
+
+    .top-pricing-header span {
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--horizon-green);
+    }
+
+    .top-pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+
+    .top-price-tile {
+      background: var(--bg-white);
+      border: 1px solid var(--border-light);
+      border-top: 4px solid var(--bg-black);
+      border-radius: 4px;
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .top-price-tile.highlight {
+      border-top-color: var(--horizon-green);
+      border-color: var(--horizon-green);
+    }
+
+    .top-price-label {
+      font-size: 0.75rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--horizon-green);
+      margin-bottom: 4px;
+    }
+
+    .top-price-name {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--bg-black);
+      margin-bottom: 6px;
+    }
+
+    .top-price-amount {
+      font-size: 1.55rem;
+      font-weight: 800;
+      color: var(--bg-black);
+      line-height: 1.15;
+    }
+
+    .top-price-amount small {
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .top-price-note {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      margin-top: 6px;
+    }
+
+    /* OPTION A & B DROPDOWNS */
+    .options-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 28px;
+      margin-bottom: 48px;
+    }
+
+    .option-panel {
+      background: var(--bg-white);
+      border: 2px solid var(--bg-black);
+      border-top: 5px solid var(--horizon-green);
+      border-radius: 4px;
+      padding: 28px;
+    }
+
+    .option-tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      background: var(--horizon-green-tint);
+      color: var(--horizon-green);
+      padding: 4px 10px;
+      border-radius: 3px;
+      margin-bottom: 10px;
+    }
+
+    .option-panel h3 {
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--bg-black);
+      margin-bottom: 8px;
+    }
+
+    .hot-marketing-line {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--horizon-green);
+      margin-bottom: 18px;
+      line-height: 1.4;
+    }
+
+    details.service-dropdown {
+      border: 1px solid var(--border-light);
+      background: var(--bg-light);
+      border-radius: 4px;
+      margin-bottom: 12px;
+      overflow: hidden;
+    }
+
+    details.service-dropdown[open] {
+      background: var(--bg-white);
+      border-color: var(--horizon-green);
+    }
+
+    details.service-dropdown summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 14px 16px;
+      font-weight: 700;
+      font-size: 0.96rem;
+      color: var(--bg-black);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      user-select: none;
+    }
+
+    details.service-dropdown summary::-webkit-details-marker {
+      display: none;
+    }
+
+    details.service-dropdown summary::after {
+      content: "+";
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--horizon-green);
+      line-height: 1;
+      transition: transform 0.2s ease;
+    }
+
+    details.service-dropdown[open] summary::after {
+      content: "−";
+    }
+
+    .dropdown-body {
+      padding: 0 16px 16px;
+      border-top: 1px solid var(--border-light);
+      padding-top: 12px;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    .dropdown-body ul {
+      padding-left: 18px;
+      margin-top: 8px;
+    }
+
+    .dropdown-body li {
+      margin-bottom: 6px;
+      color: var(--text-main);
+    }
+
     /* SECTIONS GENERAL */
     section {
       padding: 76px 0;
@@ -350,19 +540,6 @@
     .sprint-banner.dark-sprint p,
     .sprint-banner.dark-sprint li {
       color: #E0E0E0;
-    }
-
-    .sprint-grid {
-      display: grid;
-      grid-template-columns: 1.2fr 1.8fr;
-      gap: 28px;
-      align-items: center;
-    }
-
-    @media (max-width: 780px) {
-      .sprint-grid {
-        grid-template-columns: 1fr;
-      }
     }
 
     /* PRICING CARDS */
@@ -521,14 +698,6 @@
       line-height: 1.5;
     }
 
-    /* COMMUNITY & TEAM EVENTS */
-    .community-box {
-      background: var(--bg-white);
-      border: 2px solid var(--bg-black);
-      padding: 36px;
-      border-radius: 4px;
-    }
-
     /* FOUNDER BIO */
     .bio-wrapper {
       background: var(--bg-white);
@@ -644,7 +813,6 @@
         <a href="#executive-assistance">Remote Executive Assistants</a>
         <a href="#ea-pricing">EA Packages &amp; Sprints</a>
         <a href="#restorative-workplace">Restorative Workplace &amp; Second-Chance</a>
-        <a href="#community-events">Community &amp; Team Events</a>
         <a href="#about">About the Founder</a>
         <a href="YOUR_MONDAY_FORM_URL_HERE" target="_blank" rel="noopener" class="btn btn-green nav-cta">Start Intake Form</a>
       </nav>
@@ -685,6 +853,53 @@
         <div class="proof-item">
           <div class="proof-number">1,300<span>%</span></div>
           <div class="proof-label">Operational scaling architected from 1 to 14 regional sites with standardized SOPs.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PRICING ACROSS THE TOP -->
+  <div class="top-pricing-strip">
+    <div class="container">
+      <div class="top-pricing-header">
+        <h2>At-a-Glance Support &amp; Sprint Pricing</h2>
+        <span>$0 Setup Fee &bull; 4-Week Deliverable Cycles &bull; No Hourly Guesswork</span>
+      </div>
+      <div class="top-pricing-grid">
+        <div class="top-price-tile highlight">
+          <div>
+            <div class="top-price-label">Starter Sprint</div>
+            <div class="top-price-name">500-Email Triage Reset</div>
+            <div class="top-price-amount">$195 <small>one-time</small></div>
+          </div>
+          <div class="top-price-note">5 business days &bull; Reg. $225</div>
+        </div>
+
+        <div class="top-price-tile">
+          <div>
+            <div class="top-price-label">Tier 1</div>
+            <div class="top-price-name">Core Admin &amp; Field Calls</div>
+            <div class="top-price-amount">$125 <small>/ week</small></div>
+          </div>
+          <div class="top-price-note">$500 / 4 weeks &bull; 3–5 deliverables</div>
+        </div>
+
+        <div class="top-price-tile highlight">
+          <div>
+            <div class="top-price-label">Tier 2 &bull; Most Popular</div>
+            <div class="top-price-name">Proposals, Billing &amp; Growth</div>
+            <div class="top-price-amount">$225 <small>/ week</small></div>
+          </div>
+          <div class="top-price-note">$900 / 4 weeks &bull; 6–8 deliverables</div>
+        </div>
+
+        <div class="top-price-tile">
+          <div>
+            <div class="top-price-label">Tier 3</div>
+            <div class="top-price-name">Case Plans &amp; Research Ops</div>
+            <div class="top-price-amount">$360 <small>/ week</small></div>
+          </div>
+          <div class="top-price-note">$1,440 / 4 weeks &bull; 10+ deliverables</div>
         </div>
       </div>
     </div>
@@ -733,6 +948,93 @@
         <p>Stop losing high-value hours to unanswered calls while out in the field, late-night catch-up at the office, and backend logistics. Choose a flat-rate inbox sprint or a 4-week recurring deliverable package backed by U.S. systems oversight and zero setup fees.</p>
       </div>
 
+      <!-- OPTION A & OPTION B DROPDOWN SELECTOR -->
+      <div class="options-grid">
+        <!-- OPTION A -->
+        <div class="option-panel">
+          <span class="option-tag">Option A</span>
+          <h3>Back-Office Executive Assistance and Support</h3>
+          <div class="hot-marketing-line">Stop working nights catching up—we answer phones in the field, organize case plans, and keep your office running like clockwork.</div>
+
+          <details class="service-dropdown" open>
+            <summary>Field Phone Coverage, Inbox &amp; Calendar Control</summary>
+            <div class="dropdown-body">
+              Keep moving on site while we handle incoming calls, messages, and scheduling cleanly.
+              <ul>
+                <li>Answer &amp; screen routine calls while you are in the field</li>
+                <li>Daily inbox triage, priority flags &amp; approval drafts</li>
+                <li>Appointment booking, reminders &amp; Friday status recap</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="service-dropdown">
+            <summary>Client &amp; Case Plan Documentation</summary>
+            <div class="dropdown-body">
+              Accurate, organized records without staying up late typing notes.
+              <ul>
+                <li>Client intake updates, case plans &amp; session notation</li>
+                <li>Compliance &amp; workflow tracking across active clients</li>
+                <li>Standardized SOPs &amp; operational reporting</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="service-dropdown">
+            <summary>Client Needs &amp; Background Research</summary>
+            <div class="dropdown-body">
+              Walk into every meeting or bid with clear, researched facts ready to go.
+              <ul>
+                <li>Researching client needs, vendor options &amp; prospect details</li>
+                <li>Concise pre-meeting briefs &amp; resource summaries</li>
+              </ul>
+            </div>
+          </details>
+        </div>
+
+        <!-- OPTION B -->
+        <div class="option-panel">
+          <span class="option-tag">Option B</span>
+          <h3>Customer Facing Growth</h3>
+          <div class="hot-marketing-line">Turn every inquiry into a booked job and get paid faster—without spending your evenings sending quotes and chasing invoices.</div>
+
+          <details class="service-dropdown" open>
+            <summary>Proposals, Quotes &amp; Fast Follow-Up</summary>
+            <div class="dropdown-body">
+              Send sharp proposals quickly so hot prospects never cool off waiting on paperwork.
+              <ul>
+                <li>Draft, format &amp; send client proposals and estimates</li>
+                <li>Timely follow-ups on open quotes and new leads</li>
+                <li>Smooth client onboarding sequences from day one</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="service-dropdown">
+            <summary>Invoicing &amp; Cash-Flow Tracking</summary>
+            <div class="dropdown-body">
+              Keep money moving in on schedule without awkward payment chasing.
+              <ul>
+                <li>Send client invoices promptly upon milestone completion</li>
+                <li>Courteous reminders on past-due balances</li>
+                <li>Weekly billing &amp; pipeline visibility</li>
+              </ul>
+            </div>
+          </details>
+
+          <details class="service-dropdown">
+            <summary>CRM Pipeline &amp; Brand Visibility</summary>
+            <div class="dropdown-body">
+              Stay top-of-mind with past, current, and future customers every week.
+              <ul>
+                <li>CRM lead tracking, stage updates &amp; client check-ins</li>
+                <li>Consistent social media scheduling &amp; content posting</li>
+              </ul>
+            </div>
+          </details>
+        </div>
+      </div>
+
       <!-- Editorial Image 1: Remote Support -->
       <img src="Gemini_Generated_Image_70txdx70txdx70tx.jpeg" alt="Calm, organized modern executive desk with laptop and planner" class="editorial-image">
 
@@ -771,7 +1073,7 @@
         </div>
       </div>
 
-      <!-- RECURRING 4-WEEK TIERS (UPDATED TIER 1, 2, 3) -->
+      <!-- RECURRING 4-WEEK TIERS (TIER 1, 2, 3) -->
       <h3 style="font-size: 1.55rem; font-weight: 800; margin-bottom: 8px;">Ongoing Weekly Deliverable Packages (4-Week Sprint Cycle)</h3>
       <p style="color: var(--text-muted); margin-bottom: 28px;">50% to 80% lower than traditional U.S. virtual assistant agencies ($1,480–$5,200/mo)—with guaranteed weekly completion milestones and zero setup fees.</p>
 
@@ -960,38 +1262,8 @@
     </div>
   </section>
 
-  <!-- COMMUNITY & TEAM / STAFFING CONNECTION EVENTS -->
-  <section id="community-events">
-    <div class="container">
-      <div class="community-box">
-        <span class="eyebrow">Workforce Pipelines &amp; Live Convenings</span>
-        <h2 style="font-size: 1.9rem; font-weight: 800; margin-bottom: 12px;">Community &amp; Team Staffing Connection Events</h2>
-        <p style="color: var(--text-muted); font-size: 1.02rem; max-width: 800px; margin-bottom: 28px;">
-          Horizon designs and facilitates live employer-talent connection events, workforce roundtables, and team alignment gatherings—bridging regional employers, HR leaders, and pre-screened, work-ready candidates in structured, supportive spaces.
-        </p>
-
-        <div class="grid-3" style="margin-bottom: 28px;">
-          <div class="card card-green-top">
-            <h3>Employer &amp; Second-Chance Hiring Mixers</h3>
-            <p>Direct-to-employer hiring showcases connecting businesses and corporate recruiters with vetted talent, complete with on-site IRS WOTC tax credit and U.S. DOL Federal Bonding support.</p>
-          </div>
-          <div class="card card-green-top">
-            <h3>Workforce &amp; Community Roundtables</h3>
-            <p>Multi-stakeholder convenings uniting local employers, workforce boards, and community agencies to solve regional staffing bottlenecks and boost long-term retention.</p>
-          </div>
-          <div class="card card-green-top">
-            <h3>Team Alignment &amp; Culture Workshops</h3>
-            <p>Interactive off-sites and facilitated team sessions that strengthen supervisor communication, onboard new cohorts smoothly, and prevent workplace friction.</p>
-          </div>
-        </div>
-
-        <a href="YOUR_MONDAY_FORM_URL_HERE" target="_blank" rel="noopener" class="btn btn-green">Host or Partner on a Connection Event</a>
-      </div>
-    </div>
-  </section>
-
   <!-- FOUNDER BIO -->
-  <section id="about" class="section-light">
+  <section id="about">
     <div class="container">
       <div class="bio-wrapper">
         <span class="eyebrow">Leadership &amp; Institutional Pedigree</span>
