@@ -3,21 +3,21 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Horizon Executive Solutions | Fractional Executive Operations &amp; Restorative Workplace Strategy</title>
+  <title>Horizon Executive Solutions | Fractional Executive Support &amp; Restorative Workplace Strategy</title>
   <style>
     :root {
       --bg-white: #FFFFFF;
-      --bg-warm: #FAF9F6;
-      --bg-light: #F4F6F4;
-      --bg-black: #111312;
-      --bg-dark-card: #1A1D1B;
-      --text-main: #181A19;
-      --text-muted: #4C524E;
-      --border-light: #E2E6E3;
-      --border-dark: #2E3330;
+      --bg-light: #F6F7F6;
+      --bg-black: #0D0D0D;
+      --bg-dark-card: #161616;
+      --text-main: #111111;
+      --text-muted: #4A4A4A;
+      --text-light: #F4F4F4;
+      --border-light: #E2E4E2;
+      --border-dark: #2B2B2B;
       --horizon-green: #1E5C3A;
       --horizon-green-hover: #16462B;
-      --horizon-green-tint: #EDF5F0;
+      --horizon-green-tint: #EEF5F0;
     }
 
     * {
@@ -34,7 +34,7 @@
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       color: var(--text-main);
       background-color: var(--bg-white);
-      line-height: 1.65;
+      line-height: 1.6;
       -webkit-font-smoothing: antialiased;
     }
 
@@ -49,10 +49,9 @@
       padding: 0 24px;
     }
 
-    /* HEADER & NAVIGATION */
+    /* HEADER & STACKED LOGO */
     header {
-      background: rgba(255, 255, 255, 0.97);
-      backdrop-filter: blur(8px);
+      background: var(--bg-white);
       border-bottom: 2px solid var(--bg-black);
       position: sticky;
       top: 0;
@@ -63,7 +62,7 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      padding: 16px 24px 14px;
+      padding: 18px 24px 14px;
       max-width: 1140px;
       margin: 0 auto;
     }
@@ -72,11 +71,12 @@
       display: flex;
       flex-direction: column;
       align-items: center;
-      margin-bottom: 12px;
+      text-align: center;
+      margin-bottom: 14px;
     }
 
     .brand-logo-img {
-      height: 74px;
+      height: 76px;
       width: auto;
       max-width: 100%;
       display: block;
@@ -87,7 +87,7 @@
       flex-wrap: wrap;
       justify-content: center;
       align-items: center;
-      gap: 20px;
+      gap: 22px;
       border-top: 1px solid var(--border-light);
       padding-top: 12px;
       width: 100%;
@@ -106,14 +106,13 @@
 
     .btn {
       display: inline-block;
-      padding: 13px 26px;
-      font-size: 0.94rem;
+      padding: 12px 24px;
+      font-size: 0.92rem;
       font-weight: 700;
-      border-radius: 5px;
+      border-radius: 4px;
       transition: all 0.2s ease;
       cursor: pointer;
       border: 2px solid transparent;
-      text-align: center;
     }
 
     .btn-green {
@@ -125,7 +124,6 @@
     .btn-green:hover {
       background-color: var(--horizon-green-hover);
       border-color: var(--horizon-green-hover);
-      transform: translateY(-1px);
     }
 
     .btn-outline-dark {
@@ -157,8 +155,8 @@
 
     /* HERO */
     .hero {
-      background: linear-gradient(180deg, var(--bg-warm) 0%, var(--bg-white) 100%);
-      padding: 76px 0 68px;
+      background-color: var(--bg-white);
+      padding: 72px 0 64px;
       border-bottom: 1px solid var(--border-light);
     }
 
@@ -167,50 +165,42 @@
       font-size: 0.78rem;
       font-weight: 800;
       text-transform: uppercase;
-      letter-spacing: 0.13em;
+      letter-spacing: 0.14em;
       color: var(--horizon-green);
       background: var(--horizon-green-tint);
-      padding: 6px 14px;
+      padding: 6px 12px;
       border-left: 4px solid var(--horizon-green);
-      border-radius: 0 4px 4px 0;
-      margin-bottom: 20px;
+      margin-bottom: 18px;
     }
 
     .hero h1 {
-      font-size: clamp(2.25rem, 4.2vw, 3.45rem);
+      font-size: clamp(2.2rem, 4.2vw, 3.4rem);
       font-weight: 800;
-      line-height: 1.13;
+      line-height: 1.12;
       letter-spacing: -0.02em;
-      max-width: 900px;
-      margin-bottom: 22px;
+      max-width: 880px;
+      margin-bottom: 20px;
       color: var(--bg-black);
     }
 
     .hero p {
-      font-size: 1.16rem;
+      font-size: 1.15rem;
       color: var(--text-muted);
-      max-width: 790px;
-      margin-bottom: 34px;
+      max-width: 760px;
+      margin-bottom: 32px;
     }
 
     .hero-actions {
       display: flex;
       flex-wrap: wrap;
-      gap: 16px;
+      gap: 14px;
     }
 
-    .hero-trust-note {
-      margin-top: 20px;
-      font-size: 0.9rem;
-      color: var(--text-muted);
-      font-weight: 500;
-    }
-
-    /* IMPACT PROOF BAR */
+    /* PROOF BAR */
     .proof-bar {
       background-color: var(--bg-black);
       color: #FFFFFF;
-      padding: 46px 0;
+      padding: 44px 0;
       border-bottom: 4px solid var(--horizon-green);
     }
 
@@ -234,24 +224,18 @@
     }
 
     .proof-number span {
-      color: #54B980;
+      color: #48A872;
     }
 
     .proof-label {
-      font-size: 0.92rem;
-      color: #D8DDD9;
-      line-height: 1.45;
+      font-size: 0.9rem;
+      color: #D4D4D4;
+      line-height: 1.4;
     }
 
     /* SECTIONS GENERAL */
     section {
-      padding: 80px 0;
-    }
-
-    .section-warm {
-      background-color: var(--bg-warm);
-      border-top: 1px solid var(--border-light);
-      border-bottom: 1px solid var(--border-light);
+      padding: 76px 0;
     }
 
     .section-light {
@@ -260,57 +244,55 @@
       border-bottom: 1px solid var(--border-light);
     }
 
+    .section-dark {
+      background-color: var(--bg-black);
+      color: #FFFFFF;
+    }
+
     .section-header {
-      max-width: 820px;
-      margin-bottom: 46px;
+      max-width: 800px;
+      margin-bottom: 44px;
     }
 
     .section-header h2 {
-      font-size: clamp(1.85rem, 3.1vw, 2.5rem);
+      font-size: clamp(1.8rem, 3vw, 2.45rem);
       font-weight: 800;
       line-height: 1.18;
       margin-bottom: 14px;
-      color: var(--bg-black);
     }
 
     .section-header p {
-      font-size: 1.08rem;
+      font-size: 1.05rem;
       color: var(--text-muted);
     }
 
-    /* GRIDS & CARDS */
+    /* CARDS GRID */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 24px;
+    }
+
     .grid-2 {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
       gap: 28px;
     }
 
-    .grid-3 {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 26px;
-    }
-
     .card {
       background: var(--bg-white);
       border: 1px solid var(--border-light);
       border-top: 4px solid var(--bg-black);
-      padding: 30px;
-      border-radius: 6px;
-      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.03);
+      padding: 28px;
+      border-radius: 4px;
     }
 
     .card-green-top {
       border-top: 4px solid var(--horizon-green);
     }
 
-    .card-warm-left {
-      border-top: 1px solid var(--border-light);
-      border-left: 5px solid var(--horizon-green);
-    }
-
     .card h3 {
-      font-size: 1.22rem;
+      font-size: 1.2rem;
       font-weight: 700;
       margin-bottom: 10px;
       color: var(--bg-black);
@@ -331,38 +313,22 @@
 
     .source-tag {
       display: block;
-      margin-top: 14px;
+      margin-top: 12px;
       font-size: 0.78rem;
       font-weight: 600;
-      color: #6B726E;
+      color: #6B6B6B;
       text-transform: uppercase;
       letter-spacing: 0.05em;
     }
 
     /* EDITORIAL IMAGES */
-    .editorial-frame {
-      margin-bottom: 44px;
-      border-radius: 8px;
-      overflow: hidden;
-      border: 6px solid var(--bg-white);
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.09);
-      background: var(--bg-white);
-    }
-
     .editorial-image {
       width: 100%;
-      max-height: 460px;
-      object-fit: cover;
-      display: block;
-    }
-
-    .editorial-caption {
-      padding: 12px 20px;
-      background: var(--bg-white);
-      font-size: 0.88rem;
-      color: var(--text-muted);
-      border-top: 1px solid var(--border-light);
-      font-style: italic;
+      height: auto;
+      border-radius: 4px;
+      border: 5px solid var(--bg-white);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      margin-bottom: 36px;
     }
 
     /* SPRINT & SPECIAL BANNERS */
@@ -370,8 +336,9 @@
       background: var(--bg-white);
       border: 2px solid var(--bg-black);
       border-left: 6px solid var(--horizon-green);
-      padding: 34px;
-      border-radius: 6px;
+      padding: 32px;
+      border-radius: 4px;
+      margin-bottom: 36px;
     }
 
     .sprint-banner.dark-sprint {
@@ -382,59 +349,67 @@
 
     .sprint-banner.dark-sprint p,
     .sprint-banner.dark-sprint li {
-      color: #E2E6E3;
+      color: #E0E0E0;
+    }
+
+    .sprint-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1.8fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    @media (max-width: 780px) {
+      .sprint-grid {
+        grid-template-columns: 1fr;
+      }
     }
 
     /* PRICING CARDS */
     .pricing-card {
       background: var(--bg-white);
       border: 2px solid var(--bg-black);
-      padding: 34px 28px;
-      border-radius: 6px;
+      padding: 32px 28px;
+      border-radius: 4px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
-    }
-
-    .pricing-card:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.07);
     }
 
     .pricing-card.featured {
       border-color: var(--horizon-green);
-      box-shadow: 0 12px 30px rgba(30, 92, 58, 0.10);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.07);
+      position: relative;
     }
 
     .badge-featured {
       background: var(--horizon-green);
       color: #FFFFFF;
-      font-size: 0.74rem;
+      font-size: 0.72rem;
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.1em;
-      padding: 5px 11px;
+      padding: 4px 10px;
       display: inline-block;
       margin-bottom: 12px;
-      border-radius: 3px;
+      border-radius: 2px;
     }
 
     .badge-dark {
       background: var(--bg-black);
       color: #FFFFFF;
-      font-size: 0.74rem;
+      font-size: 0.72rem;
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.1em;
-      padding: 5px 11px;
+      padding: 4px 10px;
       display: inline-block;
       margin-bottom: 12px;
-      border-radius: 3px;
+      border-radius: 2px;
     }
 
     .price-tag {
-      font-size: 2.25rem;
+      font-size: 2.2rem;
       font-weight: 800;
       color: var(--bg-black);
       margin: 8px 0 4px;
@@ -449,26 +424,26 @@
 
     .cadence-pill {
       display: inline-block;
-      background: var(--bg-warm);
+      background: var(--bg-light);
       border: 1px solid var(--border-light);
-      padding: 5px 12px;
-      font-size: 0.83rem;
+      padding: 5px 10px;
+      font-size: 0.82rem;
       font-weight: 700;
       color: var(--bg-black);
-      border-radius: 4px;
+      border-radius: 3px;
       margin-bottom: 14px;
     }
 
     .check-list {
       list-style: none;
-      margin: 14px 0 26px;
+      margin: 14px 0 24px;
     }
 
     .check-list li {
-      padding-left: 24px;
+      padding-left: 22px;
       position: relative;
-      margin-bottom: 11px;
-      font-size: 0.94rem;
+      margin-bottom: 10px;
+      font-size: 0.93rem;
       color: var(--text-main);
     }
 
@@ -481,8 +456,8 @@
     }
 
     .fine-print {
-      margin-top: 28px;
-      font-size: 0.9rem;
+      margin-top: 24px;
+      font-size: 0.88rem;
       color: var(--text-muted);
       text-align: center;
     }
@@ -491,36 +466,28 @@
     .hr-callout {
       background: var(--horizon-green-tint);
       border-left: 6px solid var(--horizon-green);
-      padding: 32px 36px;
-      margin-bottom: 46px;
-      border-radius: 0 6px 6px 0;
+      padding: 28px 32px;
+      margin-bottom: 44px;
+      border-radius: 0 4px 4px 0;
     }
 
     .hr-callout h3 {
-      font-size: 1.4rem;
+      font-size: 1.35rem;
       font-weight: 800;
       color: var(--bg-black);
-      margin-bottom: 10px;
+      margin-bottom: 8px;
     }
 
     .hr-callout p {
       color: var(--text-main);
-      font-size: 1.04rem;
+      font-size: 1.02rem;
     }
 
     /* 5-STAGE PROTOCOL */
-    .protocol-wrapper {
-      background: var(--bg-black);
-      padding: 46px 36px;
-      border-radius: 6px;
-      color: #FFFFFF;
-      border-top: 5px solid var(--horizon-green);
-    }
-
     .protocol-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 20px;
+      gap: 18px;
       margin-top: 28px;
     }
 
@@ -529,39 +496,37 @@
       border: 1px solid var(--border-dark);
       border-top: 4px solid var(--horizon-green);
       padding: 24px 20px;
-      border-radius: 5px;
+      border-radius: 4px;
     }
 
     .stage-num {
-      font-size: 0.82rem;
+      font-size: 0.85rem;
       font-weight: 800;
       letter-spacing: 0.12em;
-      color: #54B980;
+      color: #48A872;
       margin-bottom: 8px;
       display: block;
     }
 
     .stage-card h4 {
-      font-size: 1.06rem;
+      font-size: 1.05rem;
       font-weight: 700;
       color: #FFFFFF;
       margin-bottom: 10px;
     }
 
     .stage-card p {
-      font-size: 0.91rem;
-      color: #D2D6D3;
-      line-height: 1.55;
+      font-size: 0.9rem;
+      color: #CCCCCC;
+      line-height: 1.5;
     }
 
-    /* COMMUNITY & STAFFING CONNECTION EVENTS */
+    /* COMMUNITY & TEAM EVENTS */
     .community-box {
       background: var(--bg-white);
       border: 2px solid var(--bg-black);
-      border-left: 6px solid var(--horizon-green);
-      padding: 40px;
-      border-radius: 6px;
-      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.04);
+      padding: 36px;
+      border-radius: 4px;
     }
 
     /* FOUNDER BIO */
@@ -569,9 +534,8 @@
       background: var(--bg-white);
       border: 1px solid var(--border-light);
       border-left: 6px solid var(--horizon-green);
-      padding: 44px;
-      border-radius: 6px;
-      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.04);
+      padding: 40px;
+      border-radius: 4px;
     }
 
     .bio-role {
@@ -586,7 +550,7 @@
     .bio-wrapper p {
       margin-bottom: 16px;
       color: var(--text-main);
-      font-size: 1.03rem;
+      font-size: 1.02rem;
     }
 
     .bio-highlights {
@@ -599,14 +563,13 @@
       margin-bottom: 12px;
       margin-left: 20px;
       color: var(--text-main);
-      font-size: 0.98rem;
     }
 
     .sister-note {
       margin-top: 24px;
       padding-top: 16px;
       border-top: 1px solid var(--border-light);
-      font-size: 0.92rem;
+      font-size: 0.9rem;
       font-style: italic;
       color: var(--text-muted);
     }
@@ -615,32 +578,32 @@
     .cta-box {
       background: var(--bg-black);
       color: #FFFFFF;
-      padding: 60px 36px;
+      padding: 56px 36px;
       text-align: center;
       border-top: 5px solid var(--horizon-green);
-      border-radius: 6px;
+      border-radius: 4px;
     }
 
     .cta-box h2 {
-      font-size: 2.15rem;
+      font-size: 2.1rem;
       font-weight: 800;
       margin-bottom: 14px;
     }
 
     .cta-box p {
-      color: #D8DDD9;
-      max-width: 660px;
-      margin: 0 auto 30px;
-      font-size: 1.08rem;
+      color: #D4D4D4;
+      max-width: 640px;
+      margin: 0 auto 28px;
+      font-size: 1.05rem;
     }
 
     /* FOOTER */
     footer {
-      background: #0A0C0B;
-      color: #A6ACA8;
+      background: #080808;
+      color: #A0A0A0;
       padding: 40px 0;
-      font-size: 0.9rem;
-      border-top: 1px solid #222624;
+      font-size: 0.88rem;
+      border-top: 1px solid #222222;
     }
 
     .footer-flex {
@@ -649,6 +612,22 @@
       justify-content: space-between;
       align-items: center;
       gap: 16px;
+    }
+
+    .footer-brand strong {
+      color: #FFFFFF;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .footer-contact a {
+      color: #FFFFFF;
+      font-weight: 600;
+      margin-left: 16px;
+    }
+
+    .footer-contact a:hover {
+      color: #48A872;
     }
   </style>
 </head>
@@ -662,10 +641,10 @@
       </a>
 
       <nav>
-        <a href="#everyday-relief">Where We Step In</a>
-        <a href="#executive-assistance">Fractional Operations &amp; Pricing</a>
-        <a href="#restorative-workplace">Corporate Restorative &amp; Second-Chance</a>
-        <a href="#community-events">Community &amp; Staffing Events</a>
+        <a href="#executive-assistance">Remote Executive Assistants</a>
+        <a href="#ea-pricing">EA Packages &amp; Sprints</a>
+        <a href="#restorative-workplace">Restorative Workplace &amp; Second-Chance</a>
+        <a href="#community-events">Community &amp; Team Events</a>
         <a href="#about">About the Founder</a>
         <a href="YOUR_MONDAY_FORM_URL_HERE" target="_blank" rel="noopener" class="btn btn-green nav-cta">Start Intake Form</a>
       </nav>
@@ -675,17 +654,14 @@
   <!-- HERO SECTION -->
   <section id="top" class="hero">
     <div class="container">
-      <span class="eyebrow">Executive Operations &bull; Organizational Stability &bull; Restorative Workplace Strategy</span>
-      <h1>Lead your business with clarity—while we protect your time, your team, and your bottom line.</h1>
+      <span class="eyebrow">Operational Stability &bull; Fractional Executive Support &bull; Risk Mitigation</span>
+      <h1>Reclaim your bandwidth. Restore workplace trust. Scale without full-time overhead.</h1>
       <p>
-        Whether you are a growing business owner stretched thin between client work and evening paperwork, or an enterprise leader navigating workplace friction and retention risk, Horizon Executive Solutions brings calm, U.S.-led operational structure to your organization—without full-time overhead.
+        Horizon Executive Solutions delivers deliverable-based remote executive support and U.S.-led workplace restorative consulting—helping founders, small businesses, boards, and mission-driven organizations eliminate bottlenecks, prevent costly turnover, and unlock high-retention Second-Chance talent.
       </p>
       <div class="hero-actions">
-        <a href="YOUR_MONDAY_FORM_URL_HERE" target="_blank" rel="noopener" class="btn btn-green">Start with a $195 Triage Sprint</a>
-        <a href="#restorative-workplace" class="btn btn-outline-dark">Explore Corporate &amp; Board Advisory</a>
-      </div>
-      <div class="hero-trust-note">
-        U.S. Systems Oversight &bull; Deliverable-Based Execution &bull; Zero Setup Fees &bull; No Long-Term Lock-In
+        <a href="YOUR_MONDAY_FORM_URL_HERE" target="_blank" rel="noopener" class="btn btn-green">Book Starter Triage Sprint ($195)</a>
+        <a href="#restorative-workplace" class="btn btn-outline-dark">Explore Restorative Workplace</a>
       </div>
     </div>
   </section>
@@ -714,34 +690,35 @@
     </div>
   </div>
 
-  <!-- PRACTICAL RELIEF FOR BUSY LEADERS & GROWING TEAMS -->
-  <section id="everyday-relief" class="section-warm">
+  <!-- EVIDENCE-BASED COST OF FRICTION -->
+  <section class="section-light">
     <div class="container">
       <div class="section-header">
-        <span class="eyebrow">Practical, Day-to-Day Operational Support</span>
-        <h2>Reclaim the hours you spend catching up after everyone else goes home.</h2>
-        <p>When founders and operational leaders are pulled in every direction, essential client follow-through stalls. We step in as your steady back-office partner so nothing falls through the cracks.</p>
+        <span class="eyebrow">The Evidence-Based Business Case</span>
+        <h2>What unresolved friction, bad hires, and admin overload cost your business.</h2>
+        <p>Every package at Horizon is engineered to protect leadership bandwidth, prevent legal exposure, and deliver measurable return on investment.</p>
       </div>
 
-      <div class="grid-2">
-        <div class="card card-warm-left">
-          <h3>Responsive Phone &amp; Calendar Management</h3>
-          <p>Never miss a prospective client or interrupt high-value fieldwork to field routine calls. We answer warmly, screen inquiries, schedule appointments directly onto your calendar, and send concise daily summaries.</p>
+      <div class="grid-3">
+        <div class="card card-green-top">
+          <div class="stat-highlight">$5,475 – $35,879</div>
+          <h3>Recruiting Cost Before Day One</h3>
+          <p>Hiring one full-time administrative employee costs $5,475 in recruiting alone ($35,879 for executive roles)—before salary, benefits, or the 50%–200% salary loss if they leave ($45,236 average replacement cost).</p>
+          <span class="source-tag">Sources: SHRM / Gallup / Express Employment</span>
         </div>
 
-        <div class="card card-warm-left">
-          <h3>Timely Proposals, Quotes &amp; Invoicing</h3>
-          <p>Revenue shouldn't wait until the weekend to get billed. We prepare and send polished proposals, issue client invoices on schedule, and handle courteous follow-ups on outstanding balances.</p>
+        <div class="card card-green-top">
+          <div class="stat-highlight">88,201 New Charges Filed (90,743 Resolved)</div>
+          <h3>2025 EEOC Workplace Claims Data</h3>
+          <p>The U.S. EEOC recorded 88,201 new workplace discrimination charges nationwide in FY 2025, recovering $660M overall. Yet over 75% of mediated workplace claims settle early before costly litigation.</p>
+          <span class="source-tag">Source: U.S. EEOC FY 2025 Enforcement &amp; Litigation Data</span>
         </div>
 
-        <div class="card card-warm-left">
-          <h3>Structured Client &amp; Case Plan Documentation</h3>
-          <p>From client intake records and session notes to organized case plans and compliance tracking, we keep your records accurate, confidential, and audit-ready.</p>
-        </div>
-
-        <div class="card card-warm-left">
-          <h3>Targeted Client &amp; Market Research</h3>
-          <p>Walking into a high-stakes meeting or preparing a grant or contract bid? We research client needs, vendor benchmarks, and background intelligence so you arrive fully prepared.</p>
+        <div class="card card-green-top">
+          <div class="stat-highlight">$2,400+ WOTC &amp; $25K Bond</div>
+          <h3>Second-Chance Hiring Incentives</h3>
+          <p>85% of HR leaders report equal or higher performance from Second-Chance hires—while employers unlock up to $2,400+ per hire in IRS Work Opportunity Tax Credits and up to $25,000 in free DOL Federal Bonding.</p>
+          <span class="source-tag">Sources: SHRM Foundation / IRS / U.S. DOL</span>
         </div>
       </div>
     </div>
@@ -751,95 +728,92 @@
   <section id="executive-assistance">
     <div class="container">
       <div class="section-header">
-        <span class="eyebrow">Division 1 &bull; Fractional Executive &amp; Back-Office Operations</span>
+        <span class="eyebrow">Division 1 &bull; Remote Executive Assistants &amp; Fractional Operations</span>
         <h2>Predictable weekly execution. Zero hourly guesswork.</h2>
-        <p>Choose a low-risk introductory sprint to clear your immediate backlog, or lock in a 4-week recurring deliverable plan overseen by U.S. operations leadership—at 50% to 80% less than traditional agencies or in-house hiring.</p>
+        <p>Stop losing high-value hours to unanswered calls while out in the field, late-night catch-up at the office, and backend logistics. Choose a flat-rate inbox sprint or a 4-week recurring deliverable package backed by U.S. systems oversight and zero setup fees.</p>
       </div>
 
-      <!-- Editorial Image 1 -->
-      <div class="editorial-frame">
-        <img src="Gemini_Generated_Image_70txdx70txdx70tx.jpeg" alt="Calm, organized modern executive desk with laptop and planner" class="editorial-image" />
-        <div class="editorial-caption">Structured daily workflows that turn inbox overload and evening catch-up into calm, predictable execution.</div>
-      </div>
+      <!-- Editorial Image 1: Remote Support -->
+      <img src="Gemini_Generated_Image_70txdx70txdx70tx.jpeg" alt="Calm, organized modern executive desk with laptop and planner" class="editorial-image">
 
       <!-- TWO INTRODUCTORY INBOX SPRINTS -->
-      <div id="ea-pricing" class="grid-2" style="margin-bottom: 52px;">
-        <!-- Seasonal Special -->
-        <div class="sprint-banner">
-          <span class="badge-featured">Limited-Time Seasonal Special</span>
-          <h3 style="font-size: 1.45rem; font-weight: 800; margin-bottom: 6px;">Quarter-End Inbox Catch-Up Sprint</h3>
+      <div id="ea-pricing" class="grid-2" style="margin-bottom: 44px;">
+        <!-- Limited-Time Holiday Special -->
+        <div class="sprint-banner" style="margin-bottom: 0;">
+          <span class="badge-featured">Limited-Time Holiday Season Special</span>
+          <h3 style="font-size: 1.45rem; font-weight: 800; margin-bottom: 6px;">Holiday Inbox Catch-Up Sprint</h3>
           <div class="price-tag">$79 <span style="font-size: 0.95rem; font-weight: 600; color: var(--text-muted);">One-Time Special</span></div>
           <div class="price-sub">3-Business-Day Turnaround &bull; No Long-Term Contract</div>
           <p style="font-size: 0.95rem; color: var(--text-muted); margin-bottom: 12px;">
-            Start your next quarter with an organized inbox and clear priorities.
+            Wrap up the year with a clean slate before the new quarter begins.
           </p>
           <ul class="check-list">
             <li>Sort, label &amp; archive up to <strong>300 backlog emails</strong> (nothing deleted)</li>
             <li>Build a clean, searchable folder architecture</li>
             <li>Up to <strong>30 tailored draft replies</strong> ready for your review</li>
           </ul>
-          <a href="YOUR_MONDAY_FORM_URL_HERE" target="_blank" rel="noopener" class="btn btn-outline-dark" style="width: 100%;">Claim $79 Catch-Up Sprint</a>
+          <a href="YOUR_MONDAY_FORM_URL_HERE" target="_blank" rel="noopener" class="btn btn-outline-dark" style="width: 100%; text-align: center;">Claim $79 Holiday Catch-Up</a>
         </div>
 
         <!-- Primary Launch Offer: 500-Email Starter Triage Sprint -->
-        <div class="sprint-banner dark-sprint">
-          <span class="badge-featured">Most Popular First Step</span>
+        <div class="sprint-banner dark-sprint" style="margin-bottom: 0;">
+          <span class="badge-featured">Introductory Launch Offer</span>
           <h3 style="font-size: 1.45rem; font-weight: 800; margin-bottom: 6px; color: #FFFFFF;">The 500-Email Starter Triage Sprint</h3>
-          <div class="price-tag" style="color: #FFFFFF;">$195 <span style="font-size: 0.95rem; font-weight: 500; color: #C2C7C4;">One-Time Flat Rate ($225 Standard)</span></div>
-          <div class="price-sub" style="color: #54B980;">Completed Within 5 Business Days &bull; Zero Commitment</div>
+          <div class="price-tag" style="color: #FFFFFF;">$195 <span style="font-size: 0.95rem; font-weight: 500; color: #BDBDBD;">One-Time Flat Rate ($225 Post-Launch)</span></div>
+          <div class="price-sub" style="color: #5BC489;">Completed Within 5 Business Days &bull; Zero Commitment</div>
           <ul class="check-list">
-            <li style="color: #F4F6F4;">Sort, label &amp; archive up to <strong>500 backlog emails</strong></li>
-            <li style="color: #F4F6F4;">Flag &amp; summarize up to <strong>75 urgent priority messages</strong></li>
-            <li style="color: #F4F6F4;">Draft up to <strong>75 ready-to-send response templates</strong></li>
-            <li style="color: #F4F6F4;">Execute up to <strong>10 priority client/invoice follow-ups</strong> + Hand-Off Report</li>
+            <li style="color: #F4F4F4;">Sort, label &amp; archive up to <strong>500 backlog emails</strong></li>
+            <li style="color: #F4F4F4;">Flag &amp; summarize up to <strong>75 urgent priority messages</strong></li>
+            <li style="color: #F4F4F4;">Draft up to <strong>75 ready-to-send response templates</strong></li>
+            <li style="color: #F4F4F4;">Execute up to <strong>10 priority follow-ups</strong> + End-of-Sprint Hand-Off Report</li>
           </ul>
-          <a href="YOUR_MONDAY_FORM_URL_HERE" target="_blank" rel="noopener" class="btn btn-green" style="width: 100%;">Book Starter Triage Sprint ($195)</a>
+          <a href="YOUR_MONDAY_FORM_URL_HERE" target="_blank" rel="noopener" class="btn btn-green" style="width: 100%; text-align: center;">Book Starter Triage Sprint ($195)</a>
         </div>
       </div>
 
-      <!-- RECURRING 4-WEEK TIERS (TIER 1, 2, 3) -->
-      <h3 style="font-size: 1.6rem; font-weight: 800; margin-bottom: 8px;">Ongoing Weekly Deliverable Packages (4-Week Sprint Cycle)</h3>
-      <p style="color: var(--text-muted); margin-bottom: 30px;">Every package operates on clear weekly completion milestones with $0 setup fees and zero payroll overhead.</p>
+      <!-- RECURRING 4-WEEK TIERS (UPDATED TIER 1, 2, 3) -->
+      <h3 style="font-size: 1.55rem; font-weight: 800; margin-bottom: 8px;">Ongoing Weekly Deliverable Packages (4-Week Sprint Cycle)</h3>
+      <p style="color: var(--text-muted); margin-bottom: 28px;">50% to 80% lower than traditional U.S. virtual assistant agencies ($1,480–$5,200/mo)—with guaranteed weekly completion milestones and zero setup fees.</p>
 
       <div class="grid-3">
         <!-- Tier 1 -->
         <div class="pricing-card">
           <div>
             <span class="badge-dark">Tier 1</span>
-            <h3>Core Admin &amp; Phone Support</h3>
+            <h3>Core Admin &amp; Field Phone Support</h3>
             <div class="price-tag">$125<span style="font-size:1rem;font-weight:600;"> / week</span></div>
             <div class="price-sub">$500 billed every 4 weeks &bull; $0 Setup Fee</div>
             <div class="cadence-pill">3–5 Recurring Deliverables / Week</div>
-            <p style="font-size: 0.92rem; color: var(--text-muted);">Ideal for busy founders and field leaders needing dependable phone coverage, inbox triage, and calendar control.</p>
+            <p style="font-size: 0.92rem; color: var(--text-muted);">Ideal for busy owners and field leaders who need phones answered while on site, daily inbox triage, and calendar control.</p>
             <ul class="check-list">
+              <li>Live phone answering, call screening &amp; routine callbacks while you are out in the field</li>
               <li>Daily inbox triage, labeling &amp; priority flags</li>
-              <li>Warm phone answering, call screening &amp; callbacks</li>
-              <li>Calendar &amp; appointment management</li>
-              <li>Basic document formatting &amp; admin tasks</li>
-              <li>Friday executive status summary</li>
+              <li>Approval reply drafting &amp; message summaries</li>
+              <li>Calendar &amp; appointment scheduling</li>
+              <li>Basic document formatting &amp; Friday status summary</li>
             </ul>
           </div>
-          <a href="YOUR_MONDAY_FORM_URL_HERE" target="_blank" rel="noopener" class="btn btn-outline-dark">Start Tier 1</a>
+          <a href="YOUR_MONDAY_FORM_URL_HERE" target="_blank" rel="noopener" class="btn btn-outline-dark" style="text-align:center;">Start Tier 1</a>
         </div>
 
         <!-- Tier 2 -->
         <div class="pricing-card featured">
           <div>
             <span class="badge-featured">Tier 2 &bull; Most Popular</span>
-            <h3>Proposals, Billing &amp; Client Flow</h3>
+            <h3>Proposals, Invoicing &amp; Client Flow</h3>
             <div class="price-tag">$225<span style="font-size:1rem;font-weight:600;"> / week</span></div>
             <div class="price-sub">$900 billed every 4 weeks &bull; $0 Setup Fee</div>
             <div class="cadence-pill">6–8 Recurring Deliverables / Week</div>
-            <p style="font-size: 0.92rem; color: var(--text-muted);">Ideal for growing businesses needing consistent proposal preparation, invoicing, CRM upkeep, and client follow-through.</p>
+            <p style="font-size: 0.92rem; color: var(--text-muted);">Ideal for growing businesses tired of spending nights catching up on quotes, billing, CRM updates, and client follow-ups.</p>
             <ul class="check-list">
               <li><strong>Everything in Tier 1</strong>, plus:</li>
-              <li>Proposal &amp; quote formatting and delivery</li>
+              <li>Proposal &amp; quote preparation and delivery</li>
               <li>Invoice issuance &amp; overdue balance follow-ups</li>
               <li>CRM pipeline updates &amp; lead tracking</li>
-              <li>Client onboarding &amp; social media scheduling</li>
+              <li>Client onboarding sequences &amp; social scheduling</li>
             </ul>
           </div>
-          <a href="YOUR_MONDAY_FORM_URL_HERE" target="_blank" rel="noopener" class="btn btn-green">Start Tier 2</a>
+          <a href="YOUR_MONDAY_FORM_URL_HERE" target="_blank" rel="noopener" class="btn btn-green" style="text-align:center;">Start Tier 2</a>
         </div>
 
         <!-- Tier 3 -->
@@ -850,83 +824,46 @@
             <div class="price-tag">$360<span style="font-size:1rem;font-weight:600;"> / week</span></div>
             <div class="price-sub">$1,440 billed every 4 weeks &bull; $0 Setup Fee</div>
             <div class="cadence-pill">10+ Recurring Deliverables / Week</div>
-            <p style="font-size: 0.92rem; color: var(--text-muted);">Ideal for service practices, nonprofits, and executives needing structured client/case plans, research, and SOP reporting.</p>
+            <p style="font-size: 0.92rem; color: var(--text-muted);">Ideal for founders, service practices, nonprofits, and executives needing structured client/case documentation and client research.</p>
             <ul class="check-list">
               <li><strong>Everything in Tier 2</strong>, plus:</li>
-              <li>Client &amp; case plan documentation and intake</li>
-              <li>Targeted client &amp; market research briefs</li>
-              <li>Meeting/session notation &amp; compliance logs</li>
+              <li>Client &amp; case plan documentation and intake records</li>
+              <li>Targeted research on client needs, prospects &amp; RFPs</li>
+              <li>Full CRM administration &amp; meeting/session notation</li>
               <li>Custom SOP creation &amp; operational reporting</li>
             </ul>
           </div>
-          <a href="YOUR_MONDAY_FORM_URL_HERE" target="_blank" rel="noopener" class="btn btn-outline-dark">Start Tier 3</a>
+          <a href="YOUR_MONDAY_FORM_URL_HERE" target="_blank" rel="noopener" class="btn btn-outline-dark" style="text-align:center;">Start Tier 3</a>
         </div>
       </div>
 
       <p class="fine-print">
-        According to SHRM, recruiting a single full-time administrative employee costs an average of <strong>$5,475</strong> before salary or benefits[cite: 4]. With Horizon, a full year of Tier 1 support ($6,000) costs roughly what it takes just to recruit in-house[cite: 4].
+        All packages operate on a 4-week sprint cycle with transparent weekly completion milestones and zero setup fees. Need custom CRM architecture or a one-time systems build? Ask about our Custom Project Sprints.
       </p>
     </div>
   </section>
 
-  <!-- EVIDENCE-BASED BUSINESS CASE (SMALL BUSINESS TO FORTUNE 500) -->
-  <section class="section-warm">
-    <div class="container">
-      <div class="section-header">
-        <span class="eyebrow">The Evidence-Based Business Case</span>
-        <h2>The measurable cost of turnover, unresolved conflict, and administrative drag.</h2>
-        <p>Whether scaling a regional company or governing an enterprise workforce, proactive operational and cultural systems protect leadership bandwidth and mitigate legal exposure.</p>
-      </div>
-
-      <div class="grid-3">
-        <div class="card card-green-top">
-          <div class="stat-highlight">$5,475 – $35,879</div>
-          <h3>Recruiting &amp; Replacement Cost</h3>
-          <p>Hiring one full-time employee costs $5,475 in recruiting alone ($35,879 for executive roles)—before salary, benefits, or the 50%–200% salary loss when turnover strikes ($45,236 average replacement cost).</p>
-          <span class="source-tag">Sources: SHRM / Gallup / Express Employment</span>
-        </div>
-
-        <div class="card card-green-top">
-          <div class="stat-highlight">88,201 New Charges Filed</div>
-          <h3>U.S. EEOC Workplace Claims Data</h3>
-          <p>The U.S. EEOC recorded 88,201 new workplace discrimination charges nationwide in FY 2025 (90,743 resolved), recovering $660M+ overall. Yet over 75% of mediated workplace claims settle early before formal litigation.</p>
-          <span class="source-tag">Source: U.S. EEOC FY 2025 Enforcement Data</span>
-        </div>
-
-        <div class="card card-green-top">
-          <div class="stat-highlight">$2,400+ WOTC &amp; $25K Bond</div>
-          <h3>Second-Chance Talent ROI</h3>
-          <p>85% of HR leaders report equal or higher performance from Second-Chance hires—while employers unlock up to $2,400+ per hire in IRS Work Opportunity Tax Credits and up to $25,000 in free DOL Federal Bonding.</p>
-          <span class="source-tag">Sources: SHRM Foundation / IRS / U.S. DOL</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- DIVISION 2: CORPORATE, ENTERPRISE & FORTUNE 500 RESTORATIVE WORKPLACE CONSULTING -->
+  <!-- DIVISION 2: U.S.-LED RESTORATIVE JUSTICE & SECOND-CHANCE CONSULTING -->
   <section id="restorative-workplace" class="section-light">
     <div class="container">
       <div class="section-header">
-        <span class="eyebrow">Division 2 &bull; Enterprise, Board &amp; Fortune 500 Advisory</span>
-        <h2>Restore workplace trust. Prevent executive and team turnover. Build resilient cultures.</h2>
-        <p>Led directly by Principal Systems Architect Angelia B. Clark, MA, Horizon partners with corporate executives, General Counsel, CHROs, and boards to resolve high-stakes workplace friction early, strengthen leadership accountability, and integrate compliant Second-Chance talent pipelines[cite: 3].</p>
+        <span class="eyebrow">Division 2 &bull; U.S.-Led Restorative Justice &amp; Workplace Consulting</span>
+        <h2>Restore workplace trust. Prevent costly turnover. Unlock untapped talent.</h2>
+        <p>Led directly by our U.S.-based Principal Systems Architect, Horizon partners with executives, HR leaders, and boards to mediate disputes early, rebuild healthy workplace climates, and implement compliant Second-Chance hiring frameworks.</p>
       </div>
 
-      <!-- Editorial Image 2 -->
-      <div class="editorial-frame">
-        <img src="Gemini_Generated_Image_70txdx70txdx70tx%20(1).jpeg" alt="Focused, respectful leadership team conversation in a modern office" class="editorial-image" />
-        <div class="editorial-caption">Structured, confidential restorative facilitation that turns workplace tension into aligned leadership and enforceable trust.</div>
-      </div>
+      <!-- Editorial Image 2: Restorative Conversation -->
+      <img src="Gemini_Generated_Image_70txdx70txdx70tx%20(1).jpeg" alt="Focused, respectful leadership team conversation in a modern office" class="editorial-image">
 
-      <!-- HR & LEGAL PARTNERSHIP CALLOUT -->
+      <!-- HR Support Callout -->
       <div class="hr-callout">
-        <h3>We Do Not Replace Your HR or Legal Department—We Protect Them.</h3>
+        <h3>We Do Not Replace Your HR Department—We Protect It.</h3>
         <p>
-          Traditional HR and internal counsel are built to enforce policy and defend the enterprise during formal investigations. Horizon operates upstream as a neutral, structured strategic partner for both leadership and employees—resolving interpersonal friction, supervisor blind spots, and cultural breakdowns before they escalate into EEOC claims, executive departures, brand damage, or costly litigation.
+          Traditional HR is built to enforce policy and defend the organization during formal investigations. Horizon operates upstream as a neutral, structured advocate for both leadership and employees—resolving interpersonal friction, supervisor blind spots, and cultural breakdowns before they escalate into grievances, resignations, or costly litigation.
         </p>
       </div>
 
-      <!-- CORPORATE & ENTERPRISE CONSULTING PACKAGES -->
+      <!-- RESTORATIVE & SECOND-CHANCE CONSULTING PACKAGES -->
       <div class="grid-3" style="margin-bottom: 52px;">
         <!-- Consulting Package 1 -->
         <div class="pricing-card">
@@ -935,15 +872,15 @@
             <h3>Second-Chance Hiring &amp; Compliance Readiness</h3>
             <div class="price-tag">$2,250</div>
             <div class="price-sub">Led Directly by U.S. Principal Consultant</div>
-            <p style="font-size: 0.92rem; color: var(--text-muted);">For HR leaders and enterprise employers expanding high-retention talent pools while maintaining strict Fair-Chance compliance.</p>
+            <p style="font-size: 0.92rem; color: var(--text-muted);">For HR leaders and employers expanding talent pipelines with justice-impacted candidates while staying Fair-Chance compliant.</p>
             <ul class="check-list">
               <li>Fair-Chance &amp; structured interview workflow audit</li>
               <li><strong>IRS Work Opportunity Tax Credit (WOTC)</strong> intake &amp; screening SOPs ($2,400+ per eligible hire)</li>
               <li><strong>U.S. DOL Federal Bonding</strong> enrollment &amp; risk-mitigation playbook ($5K–$25K zero-deductible coverage)</li>
-              <li>90-day onboarding &amp; supervisor retention framework[cite: 4]</li>
+              <li>90-day onboarding &amp; supervisor retention framework</li>
             </ul>
           </div>
-          <a href="YOUR_MONDAY_FORM_URL_HERE" target="_blank" rel="noopener" class="btn btn-outline-dark">Book Readiness Sprint</a>
+          <a href="YOUR_MONDAY_FORM_URL_HERE" target="_blank" rel="noopener" class="btn btn-outline-dark" style="text-align:center;">Book Readiness Sprint</a>
         </div>
 
         <!-- Consulting Package 2 -->
@@ -953,42 +890,42 @@
             <h3>Restorative Conflict Mediation &amp; Team Reset</h3>
             <div class="price-tag">$4,500</div>
             <div class="price-sub">Facilitated Directly by U.S. Principal Consultant</div>
-            <p style="font-size: 0.92rem; color: var(--text-muted);">For departments and leadership teams experiencing interpersonal friction, communication breakdowns, or early-stage grievances.</p>
+            <p style="font-size: 0.92rem; color: var(--text-muted);">For teams facing leadership friction, communication breakdowns, or early-stage employee complaints before escalation.</p>
             <ul class="check-list">
               <li>Confidential 1-on-1 stakeholder listening intakes under NDA</li>
               <li>U.S.-led facilitated restorative mediation sessions</li>
               <li>Written <strong>Restorative Accountability &amp; Communication Compact</strong></li>
-              <li>30-day post-mediation executive check-in[cite: 4]</li>
+              <li>30-day post-mediation executive check-in</li>
             </ul>
           </div>
-          <a href="YOUR_MONDAY_FORM_URL_HERE" target="_blank" rel="noopener" class="btn btn-green">Request Team Reset</a>
+          <a href="YOUR_MONDAY_FORM_URL_HERE" target="_blank" rel="noopener" class="btn btn-green" style="text-align:center;">Request Team Reset</a>
         </div>
 
         <!-- Consulting Package 3 -->
         <div class="pricing-card">
           <div>
-            <span class="badge-dark">6–8 Week Enterprise Protocol</span>
+            <span class="badge-dark">6–8 Week Organizational Protocol</span>
             <h3>5-Stage Cultural Climate &amp; Restoration Protocol</h3>
             <div class="price-tag">$8,500</div>
             <div class="price-sub">Architected &amp; Led by U.S. Principal Consultant</div>
-            <p style="font-size: 0.92rem; color: var(--text-muted);">For corporations, boards, and multi-site organizations seeking a comprehensive culture diagnostic, leadership realignment, and retention rebuild.</p>
+            <p style="font-size: 0.92rem; color: var(--text-muted);">For companies, nonprofits, and boards seeking a full-scale culture diagnostic, restorative alignment, and retention rebuild.</p>
             <ul class="check-list">
               <li><strong>Stage 1:</strong> Anonymous Organizational Climate Audit</li>
               <li><strong>Stage 2:</strong> Facilitated Listening Circles &amp; Intakes</li>
               <li><strong>Stage 3:</strong> Executive Root-Cause Friction Diagnostic</li>
               <li><strong>Stage 4:</strong> Restorative Policy &amp; Leadership Redesign</li>
-              <li><strong>Stage 5:</strong> 60-Day Retention &amp; Culture KPI Scorecard[cite: 4]</li>
+              <li><strong>Stage 5:</strong> 60-Day Retention &amp; Culture KPI Scorecard</li>
             </ul>
           </div>
-          <a href="YOUR_MONDAY_FORM_URL_HERE" target="_blank" rel="noopener" class="btn btn-outline-dark">Scope 5-Stage Protocol</a>
+          <a href="YOUR_MONDAY_FORM_URL_HERE" target="_blank" rel="noopener" class="btn btn-outline-dark" style="text-align:center;">Scope 5-Stage Protocol</a>
         </div>
       </div>
 
       <!-- 5-STAGE RESTORATIVE ACCOUNTABILITY PROTOCOL -->
-      <div class="protocol-wrapper">
-        <span class="eyebrow" style="background: rgba(84, 185, 128, 0.15); color: #67D195; border-color: #54B980;">Proprietary Methodology</span>
-        <h3 style="font-size: 1.75rem; font-weight: 800; margin-bottom: 10px;">The 5-Stage Restorative Accountability Protocol</h3>
-        <p style="color: #D2D6D3; max-width: 780px; font-size: 1rem;">
+      <div style="background: var(--bg-black); padding: 40px 32px; border-radius: 4px; color: #FFFFFF;">
+        <span class="eyebrow" style="background: rgba(72, 168, 114, 0.15); color: #5BC489;">Proprietary Methodology</span>
+        <h3 style="font-size: 1.7rem; font-weight: 800; margin-bottom: 10px;">The 5-Stage Restorative Accountability Protocol</h3>
+        <p style="color: #CCCCCC; max-width: 760px; font-size: 0.98rem;">
           Unlike traditional mediation—which focuses narrowly on transactional compromise—our 5-stage protocol balances institutional risk protection with authentic human accountability to prevent repeat conflict.
         </p>
 
@@ -1023,45 +960,38 @@
     </div>
   </section>
 
-  <!-- COMMUNITY & STAFFING CONNECTION EVENTS (RESTORED) -->
-  <section id="community-events" class="section-warm">
+  <!-- COMMUNITY & TEAM / STAFFING CONNECTION EVENTS -->
+  <section id="community-events">
     <div class="container">
       <div class="community-box">
         <span class="eyebrow">Workforce Pipelines &amp; Live Convenings</span>
-        <h2 style="font-size: 2rem; font-weight: 800; margin-bottom: 14px;">Community &amp; Staffing Connection Events</h2>
-        <p style="color: var(--text-muted); font-size: 1.06rem; max-width: 820px; margin-bottom: 30px;">
-          Great organizations are built when committed employers and vetted, motivated talent meet face-to-face in structured, supportive spaces. Horizon designs and facilitates live community hiring convenings, employer-talent showcases, and team alignment gatherings that strengthen local economies while solving critical staffing shortages.
+        <h2 style="font-size: 1.9rem; font-weight: 800; margin-bottom: 12px;">Community &amp; Team Staffing Connection Events</h2>
+        <p style="color: var(--text-muted); font-size: 1.02rem; max-width: 800px; margin-bottom: 28px;">
+          Horizon designs and facilitates live employer-talent connection events, workforce roundtables, and team alignment gatherings—bridging regional employers, HR leaders, and pre-screened, work-ready candidates in structured, supportive spaces.
         </p>
 
-        <div class="grid-3" style="margin-bottom: 32px;">
+        <div class="grid-3" style="margin-bottom: 28px;">
           <div class="card card-green-top">
             <h3>Employer &amp; Second-Chance Hiring Mixers</h3>
-            <p>Curated, direct-to-employer hiring events connecting regional businesses, HR leaders, and corporate recruiters with pre-screened, work-ready candidates—complete with on-site WOTC tax credit and DOL bonding guidance.</p>
+            <p>Direct-to-employer hiring showcases connecting businesses and corporate recruiters with vetted talent, complete with on-site IRS WOTC tax credit and U.S. DOL Federal Bonding support.</p>
           </div>
-
           <div class="card card-green-top">
-            <h3>Workforce Agency &amp; Community Roundtables</h3>
-            <p>Multi-stakeholder convenings uniting municipal leaders, workforce boards, nonprofits, and private employers to build sustainable regional talent pipelines and reduce turnover across high-demand industries.</p>
+            <h3>Workforce &amp; Community Roundtables</h3>
+            <p>Multi-stakeholder convenings uniting local employers, workforce boards, and community agencies to solve regional staffing bottlenecks and boost long-term retention.</p>
           </div>
-
           <div class="card card-green-top">
-            <h3>Leadership Retreats &amp; Team Alignment Days</h3>
-            <p>Facilitated off-sites and interactive workshops that rebuild trust across departments, onboard new cohorts, and align supervisors around clear communication and retention standards.</p>
+            <h3>Team Alignment &amp; Culture Workshops</h3>
+            <p>Interactive off-sites and facilitated team sessions that strengthen supervisor communication, onboard new cohorts smoothly, and prevent workplace friction.</p>
           </div>
         </div>
 
-        <div style="display: flex; flex-wrap: wrap; gap: 16px; align-items: center;">
-          <a href="YOUR_MONDAY_FORM_URL_HERE" target="_blank" rel="noopener" class="btn btn-green">Partner on an Upcoming Staffing Event</a>
-          <span style="font-size: 0.92rem; color: var(--text-muted); font-weight: 500;">
-            Available for corporate sponsors, regional chambers, workforce boards, and community coalitions.
-          </span>
-        </div>
+        <a href="YOUR_MONDAY_FORM_URL_HERE" target="_blank" rel="noopener" class="btn btn-green">Host or Partner on a Connection Event</a>
       </div>
     </div>
   </section>
 
   <!-- FOUNDER BIO -->
-  <section id="about">
+  <section id="about" class="section-light">
     <div class="container">
       <div class="bio-wrapper">
         <span class="eyebrow">Leadership &amp; Institutional Pedigree</span>
@@ -1071,16 +1001,16 @@
           Angelia B. Clark is a national and international organizational systems architect, executive administrator, and certified restorative justice facilitator with <strong>25+ years of experience</strong> stabilizing complex operations, mitigating institutional liability, and building high-retention workforces.
         </p>
         <p>
-          Known as a "brave pragmatist," Angelia bridges rigorous regulatory compliance with warm, human-centered leadership—stepping into high-friction environments and replacing operational chaos with measurable, scalable infrastructure.
+          Known as a "brave pragmatist," Angelia bridges the gap between rigorous regulatory compliance and practical, human-centered leadership. Across U.S. jurisdictions and international environments—including Pacific Island and military communities—she has specialized in stepping into high-friction organizations and replacing operational chaos with measurable, scalable infrastructure.
         </p>
         <ul class="bio-highlights">
-          <li><strong>Organizational Turnaround &amp; Retention:</strong> Reduced agency-wide staff turnover from <strong>46% to 28%</strong> in 18 months while managing 119+ staff across 12 facilities, turning an underperforming division into a net-revenue generator.</li>
-          <li><strong>Multi-Site Scaling &amp; Compliance:</strong> Directed operational infrastructure and RFP compliance for a <strong>$3M+ regional workforce portfolio</strong> across three counties, and engineered the SOPs that scaled a workforce organization from <strong>1 to 14 sites (1,300% growth)</strong> while securing <strong>$20M+ in institutional funding</strong>.</li>
-          <li><strong>High-Stakes Mediation &amp; Command Liaison:</strong> Served as Mediation Center Manager and Lead Facilitator for <strong>50+ complex court, workplace, and military-connected mediations</strong>, and previously served as an official <strong>Navy Ombudsman</strong> managing confidential crisis advocacy and cross-command coordination.</li>
-          <li><strong>Academic Credentials:</strong> Holds an <strong>M.A. in Criminal Justice</strong> (Seattle University) and a <strong>B.A. in Sociology, Law, and Society</strong> (DePaul University), with curricula delivered for Delta College, Edmonds Community College, the Federal Defenders Office, and Butte County Office of Education.</li>
+          <li><strong>Organizational Turnaround &amp; Retention:</strong> Reduced agency-wide staff turnover from <strong>46% to 28%</strong> in 18 months while managing over 119 on-call and permanent staff across 12 facilities, transforming an underperforming staffing division into a net-revenue generator.</li>
+          <li><strong>Multi-Site Scaling &amp; Compliance:</strong> Directed operational infrastructure and RFP compliance for a <strong>$3M+ regional workforce portfolio</strong> across three counties, and engineered the SOPs, safety handbooks, and hiring protocols that scaled a workforce development organization from <strong>1 to 14 sites (1,300% growth)</strong> while securing over <strong>$20M+ in institutional funding</strong>.</li>
+          <li><strong>Conflict Resolution, Mediation &amp; Military Liaison:</strong> Served as Mediation Center Manager and Lead Facilitator for <strong>50+ complex community, court, and military-connected mediations</strong>, and previously served as an official <strong>Navy Ombudsman</strong> and military command liaison—managing confidential crisis advocacy, cross-command coordination, and family readiness. She also designed Horizon’s proprietary <strong>5-Stage Accountability Protocol</strong> and <strong>Sovereign System Integrity Integration (SSII)</strong> framework to help boards, executives, and HR teams resolve workplace disputes early and protect civil rights without punitive disruption.</li>
+          <li><strong>Academic &amp; Workforce Curriculum Author:</strong> Holds an <strong>M.A. in Criminal Justice</strong> (Seattle University) and a <strong>B.A. in Sociology, Law, and Society</strong> (DePaul University). She has designed and delivered workforce readiness, leadership communication, and compliance curricula for <strong>Delta College</strong>, <strong>Edmonds Community College</strong>, the <strong>Federal Defenders Office</strong>, and <strong>Butte County Office of Education</strong>.</li>
         </ul>
         <div class="sister-note">
-          Horizon Executive Solutions operates in alignment with Stay Out Solutions, our sister social-impact initiative dedicated to workforce readiness and community stability[cite: 3].
+          Horizon Executive Solutions operates in alignment with Stay Out Solutions, our sister social-impact initiative dedicated to workforce readiness and community stability.
         </div>
       </div>
     </div>
@@ -1090,13 +1020,13 @@
   <section style="padding-top: 0;">
     <div class="container">
       <div class="cta-box">
-        <h2>Ready to bring calm, structure, and accountability to your organization?</h2>
+        <h2>Ready to reclaim your bandwidth or restore workplace trust?</h2>
         <p>
-          Whether you are booking a $195 Starter Triage Sprint to clear your administrative backlog, scheduling an executive consultation for your leadership team, or partnering on a community staffing event, our 2-minute intake gets us started right away.
+          Complete our 2-minute intake form to book your $195 Starter Triage Sprint, select your recurring weekly support tier, or schedule a confidential strategy consultation with our Principal Systems Architect.
         </p>
         <div class="hero-actions" style="justify-content: center;">
-          <a href="YOUR_MONDAY_FORM_URL_HERE" target="_blank" rel="noopener" class="btn btn-green">Complete 2-Minute Intake Form</a>
-          <a href="#pricing" class="btn btn-outline-light">Review All Packages</a>
+          <a href="YOUR_MONDAY_FORM_URL_HERE" target="_blank" rel="noopener" class="btn btn-green">Start Your 2-Minute Intake Form</a>
+          <a href="#ea-pricing" class="btn btn-outline-light">Compare Packages</a>
         </div>
       </div>
     </div>
@@ -1105,8 +1035,10 @@
   <!-- FOOTER -->
   <footer>
     <div class="container footer-flex">
-      <div><strong style="color: #FFFFFF; letter-spacing: 0.06em;">HORIZON EXECUTIVE SOLUTIONS</strong> &bull; Executive Operations, Restorative Strategy &amp; Workforce Convenings</div>
-      <div>&copy; 2026 Horizon Executive Solutions. All Rights Reserved.</div>
+      <div class="footer-brand"><strong>HORIZON EXECUTIVE SOLUTIONS</strong> &bull; Fractional Executive Operations &amp; Restorative Workplace Strategy</div>
+      <div class="footer-contact">
+        <span>&copy; 2026 Horizon Executive Solutions. All Rights Reserved.</span>
+      </div>
     </div>
   </footer>
 
